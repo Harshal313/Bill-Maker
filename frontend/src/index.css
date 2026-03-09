@@ -1,0 +1,103 @@
+@import url("https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Inter:wght@400;500;600&family=Manrope:wght@500;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 45 31% 98%;
+    --foreground: 162 47% 20%;
+    --card: 0 0% 100%;
+    --card-foreground: 162 47% 20%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 162 47% 20%;
+    --primary: 162 47% 20%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 40 34% 92%;
+    --secondary-foreground: 162 47% 20%;
+    --muted: 210 17% 96%;
+    --muted-foreground: 215 14% 42%;
+    --accent: 13 68% 63%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 215 20% 88%;
+    --input: 215 20% 88%;
+    --ring: 162 47% 25%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+  }
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+    font-family: "Courier Prime", monospace;
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+    }
+
+    .font-manrope {
+        font-family: "Manrope", sans-serif;
+    }
+
+    .font-courier {
+        font-family: "Courier Prime", monospace;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+    }
+
+    .font-manrope {
+        font-family: "Manrope", sans-serif;
+    }
+
+    .font-courier {
+        font-family: "Courier Prime", monospace;
+    }
+}
+
+.a5-sheet {
+    width: min(100%, 148mm);
+    min-height: 210mm;
+    margin-inline: auto;
+}
+
+@media print {
+    body {
+        background: #fff !important;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+
+    .a5-sheet {
+        width: 148mm;
+        min-height: 210mm;
+        box-shadow: none !important;
+        border: none !important;
+        margin: 0;
+    }
+}
