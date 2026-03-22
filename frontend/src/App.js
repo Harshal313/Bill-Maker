@@ -18,7 +18,7 @@ function App() {
           <div className="mx-auto flex w-full max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-4 md:px-8">
             <div className="stagger-reveal">
               <h1 className="font-manrope text-2xl font-extrabold text-primary" data-testid="app-title">
-                Shreya Enterprises Bill Maker
+                Bill Shreya Enterprises Bill Maker
               </h1>
               <p className="text-sm text-muted-foreground" data-testid="app-subtitle">
                 A5 purchase challan form with preview, save and PDF download

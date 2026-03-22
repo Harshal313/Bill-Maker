@@ -23,7 +23,7 @@ const BillPreview = ({ billData, totals, templateMode, previewRef }) => {
         <div className="flex items-start justify-between gap-3">
           <div>
             <p className="font-manrope text-2xl font-extrabold text-primary" data-testid="preview-company-name">
-              Shreya Enterprises Fruit Suppliers
+              Bill Shreya Enterprises Fruit Suppliers
             </p>
             <p className="text-xs text-muted-foreground" data-testid="preview-company-address">
               Plot Area, Near BSNL Office, SAVADA Dist. Jalgaon | 7020482695, 7020179515
@@ -109,7 +109,7 @@ const BillPreview = ({ billData, totals, templateMode, previewRef }) => {
       </section>
 
       <footer className="mt-12 flex justify-end border-t pt-4 text-xs" data-testid="preview-signature-section">
-        <p data-testid="preview-signatory-text">For Shreya Enterprises</p>
+        <p data-testid="preview-signatory-text">For Bill Shreya Enterprises</p>
       </footer>
     </div>
   );

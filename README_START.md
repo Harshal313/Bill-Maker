@@ -3,7 +3,7 @@
 ## Quick Start
 
 ### **Option 1: Double-Click (Easiest)**
-1. Open file explorer: `e:\New folder\`
+1. Open file explorer: `e:\Bill Shreya Enterprises\`
 2. **Double-click `start.bat`**
 3. Wait 5-10 seconds
 4. Application opens in browser automatically at `http://localhost:5174`
@@ -103,13 +103,13 @@ Open two PowerShell windows:
 
 **Window 1 - Backend:**
 ```powershell
-cd "e:\New folder\backend"
+cd "e:\Bill Shreya Enterprises\backend"
 .\.venv\Scripts\python.exe -m uvicorn server:app --host 127.0.0.1 --port 8000
 ```
 
 **Window 2 - Frontend:**
 ```powershell
-cd "e:\New folder\frontend"
+cd "e:\Bill Shreya Enterprises\frontend"
 npm run dev
 ```
 

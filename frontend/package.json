@@ -1,7 +1,7 @@
 {
   "name": "bill-maker-frontend",
   "version": "1.0.0",
-  "description": "Shreya Enterprises Bill Maker - A5 purchase challan form with preview, save and PDF download",
+  "description": "Bill Shreya Enterprises Bill Maker - A5 purchase challan form with preview, save and PDF download",
   "type": "module",
   "scripts": {
     "dev": "vite",

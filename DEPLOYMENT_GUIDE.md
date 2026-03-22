@@ -1,7 +1,7 @@
 # Shreya Enterprises Bill Maker - Deployment & Run Guide
 
 ## Project Overview
-A full-stack bill management system for Shreya Enterprises with:
+A full-stack bill management system for Bill Shreya Enterprises with:
 - **Frontend**: React + Vite with Tailwind CSS
 - **Backend**: FastAPI with MongoDB
 - **Features**: Bill creation, preview, PDF export, and history management

@@ -215,5 +215,5 @@ Refer to:
 ---
 
 **Last Updated**: March 9, 2026
-**Project**: Shreya Enterprises Bill Maker
+**Project**: Bill Shreya Enterprises Bill Maker
 **Status**: Ready for setup with required configuration
